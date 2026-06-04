@@ -41,7 +41,7 @@ services:
     container_name: calculator_frontend
     restart: unless-stopped
     ports:
-      - "3000:80"
+      - "8080:80"
     depends_on:
       - backend
 
